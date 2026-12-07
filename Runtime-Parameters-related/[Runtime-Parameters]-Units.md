@@ -5,6 +5,7 @@ Parameters described on this page:
 [UNIT_T](#UNIT_T), &nbsp;
 [UNIT_V](#UNIT_V), &nbsp;
 [UNIT_D](#UNIT_D) &nbsp;
+[Z_SUN](#Z_SUN) &nbsp;
 
 Other related parameters:
 [[NEWTON_G| [Runtime-Parameters]-Gravity#NEWTON_G]], &nbsp;
@@ -75,9 +76,10 @@ It will be overwritten when enabling the compilation option
 See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
-
-## Remarks
-
+<a name="Z_SUN"></a>
+- #### `Z_SUN` &ensp; (0.0&#8211;1.0) &ensp; [0.01295]
+  - **Description:**
+Solar metallicity in mass fraction (<var>Z</var><sub>&odot;</sub>). The default value (`0.01295`) is adopted to match both [[Grackle | [Runtime-Parameters]-Grackle]] and Cloudy, though other literature benchmarks (e.g., `0.018` in classical cooling models) can be specified as needed.
 
 <br>
 
