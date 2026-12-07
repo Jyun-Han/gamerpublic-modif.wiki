@@ -79,7 +79,11 @@ for details.
 <a name="Z_SUN"></a>
 - #### `Z_SUN` &ensp; (0.0&#8211;1.0) &ensp; [0.01295]
   - **Description:**
-Solar metallicity in mass fraction (<var>Z</var><sub>&odot;</sub>). The default value (`0.01295`) is adopted to match both [[Grackle | [Runtime-Parameters]-Grackle]] and Cloudy, though other literature benchmarks (e.g., `0.018` in classical cooling models) can be specified as needed.
+Solar metallicity in mass fraction (<var>Z</var><sub>&odot;</sub>). Common astrophysical benchmark values include:
+    - `0.01295`: Default value in GAMER, adopted to match both [[Grackle | [Runtime-Parameters]-Grackle]] (Smith et al. 2017, MNRAS, 466, 2217) and Cloudy (Ferland et al. 2017, RMxAA, 53, 385).
+    - `0.0134`: Present-day photospheric solar abundance from 3D hydrodynamic solar atmosphere models (Asplund et al. 2009, ARA&A, 47, 481).
+    - `0.0142`: Protosolar abundance value (corrected for gravitational settling/diffusion) from Asplund et al. (2009, ARA&A, 47, 481).
+    - `0.018`&#8211;`0.020`: Classical solar abundance benchmarks (e.g., Anders & Grevesse 1989, GeCoA, 53, 197), commonly adopted in classical cooling tables (e.g., Sutherland & Dopita 1993, ApJS, 88, 253) and idealized cluster merger simulations.
 
 <br>
 
